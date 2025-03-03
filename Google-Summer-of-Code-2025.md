@@ -1,6 +1,11 @@
 Mass spectrometry is an exciting and versatile tool that can be used to answer many questions in biology and chemistry. To help you get started with the project, you can take a look at the following resources below:
 
-## Reading
+## Community Building Phase (February 27th - March 24th)
+
+* During the community building phase of Google Summer of Code (GSoC), we expect those interested to introduce themselves, submit their application to OpenMS and to Google and to get familiar with the codebase. In addition to the official OpenMS guidelines please
+* Join the [OpenMS discord server](https://discord.gg/wcWETcAkvS) and introduce yourself. Be sure to tag @singjc and @LLYX!
+
+## Literature / Reading
 
 * [An Introduction to Mass Spectrometry-Based Proteomics (2023)](https://pubs.acs.org/doi/10.1021/acs.jproteome.2c00838?ref=recommended)
 * [Dinosaur: A Refined Open-Source Peptide MS Feature Detector (2016)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4933939/)
