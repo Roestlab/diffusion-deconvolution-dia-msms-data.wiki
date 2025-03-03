@@ -2,7 +2,8 @@ Mass spectrometry is an exciting and versatile tool that can be used to answer m
 
 ## Community Building Phase (February 27th - March 24th)
 
-* During the community building phase of Google Summer of Code (GSoC), we expect those interested to introduce themselves, submit their application to OpenMS and to Google and to get familiar with the codebase. In addition to the official OpenMS guidelines please
+* During the community building phase of Google Summer of Code (GSoC), we expect those interested to introduce themselves, submit their application to OpenMS and to Google and to get familiar with the codebase. See [GSoC Contributors](https://openms.de/news/gsoc2025/#gsoc-contributors)
+* Remember the [GSOC 2025 timeline](https://developers.google.com/open-source/gsoc/timeline) 
 * Join the [OpenMS discord server](https://discord.gg/wcWETcAkvS) and introduce yourself. Be sure to tag @singjc and @LLYX!
 
 ## Literature / Reading
